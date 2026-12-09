@@ -1,5 +1,7 @@
 # earwig-contrib
 
+[![License: GPL v3](https://img.shields.io/badge/License-GPL_v3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
+
 Voice commands for [Earwig](https://github.com/thndrbrrr/earwig), contributed by its users. Each file in `commands/` is a group of commands that belong together, written as [phony.el](https://github.com/ErikPrantare/phony.el) rules, as described in Earwig's manual under "Commands of your own". Load only the files you want.
 
 ## Using them
@@ -35,9 +37,15 @@ Earwig itself runs on macOS and Linux. In the table below, ✓ means the file do
 
 ## Contributing
 
+Fork and clone the [repository](https://github.com/thndrbrrr/earwig-contrib), add your commands on a branch, and open a pull request.
+
 Add a file to `commands/` for a group of commands, named `ewc-GROUP.el`, with:
 
 - a Commentary that lists its commands as they're said, its settings, and what it needs, including any operating system;
 - `(require 'earwig)` and `(require 'phony)`, and a `provide` of its name;
 - `ewc-` names, with `ewc-say-…` for the command rules and `ewc--…` for rules that only go into other rules;
 - a row in the table above.
+
+## License
+
+Distributed under the terms of the GNU General Public License Version 3. See `LICENSE` for details.
